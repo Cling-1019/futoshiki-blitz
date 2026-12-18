@@ -12,8 +12,8 @@ import sys
 
 
 def solve(n, grid, cons):
-    greater = [[] for _ in range(n * n)]  # cells this cell must exceed
-    lesser = [[] for _ in range(n * n)]
+    greater = [[] for _ in range(n * n)]  # neighbours this cell must exceed
+    lesser = [[] for _ in range(n * n)]  # neighbours this cell must stay under
     for r1, c1, r2, c2 in cons:
         a, b = r1 * n + c1, r2 * n + c2
         greater[b].append(a)
