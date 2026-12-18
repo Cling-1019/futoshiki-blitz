@@ -1,4 +1,4 @@
-"""Futoshiki solver: batch of puzzles, unique solution each.
+"""Futoshiki Blitz solver: batch of puzzles, each with a unique solution.
 
 Backtracking with minimum-remaining-values cell choice; candidate
 masks combine row/column usage with inequality bounds (a cell that
